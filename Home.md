@@ -1,0 +1,2 @@
+Welcome to the packages_apps_Settings wiki!
+This is the settings app from Dirty Unicorns, a substantially better rom that this is kanged from. Go check it out. Because this is just a complete kangerbate. And there is no element of it worth downloading. 
